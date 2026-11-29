@@ -111,3 +111,14 @@ redirect_from:
     </li>
   </ul>
 </section>
+
+<hr>
+
+<section>
+  <h3>Personal:</h3>
+  <div class="personal">
+    <img style="flex-grow: 0.667" src="/images/personal_1.jpg" alt="Portrait of two people in traditional dress in front of an ivy-covered wall" loading="lazy">
+    <img style="flex-grow: 1.333" src="/images/personal_2.jpg" alt="Sunset over a sea of fog, seen through trees" loading="lazy">
+    <img style="flex-grow: 1.333" src="/images/personal_3.jpg" alt="A pond reflecting tall trees and a blue sky" loading="lazy">
+  </div>
+</section>

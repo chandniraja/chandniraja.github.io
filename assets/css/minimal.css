@@ -77,6 +77,14 @@ ul.pubs { margin: 0; padding-left: 20px; display: grid; gap: 14px; }
 .tag { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--tag); margin-left: 6px; }
 .pubs .abstract { margin: 6px 0 0; font-size: 0.95rem; }
 
+/* Personal photos: one row, equal heights; each photo's flex-grow is its width/height ratio */
+.personal { display: flex; gap: 12px; align-items: flex-start; }
+.personal img { flex-basis: 0; min-width: 0; width: 0; height: auto; border-radius: 3px; }
+@media (max-width: 600px) {
+  .personal { flex-direction: column; }
+  .personal img { width: 50%; flex-grow: 0 !important; }
+}
+
 /* Sub-pages */
 .subnav { display: flex; flex-wrap: wrap; gap: 4px 20px; align-items: baseline; justify-content: space-between; padding-bottom: 14px; border-bottom: 1px solid var(--rule); margin-bottom: 28px; }
 .subnav .home { font-weight: 600; font-size: 1.1rem; color: var(--fg); }
