@@ -63,9 +63,9 @@ ul.pubs { margin: 0; padding-left: 20px; display: grid; gap: 14px; }
 @media (max-width: 600px) {
   .pub-body { display: flex; flex-direction: column; }
   .pub-head { order: 0; }
-  .pub-fig { order: 1; display: block; width: 100%; max-width: 360px; margin: 8px 0 6px; }
-  .pub-body > .extras { order: 2; }
-  .pub-body > .abstract { order: 3; }
+  .pub-body > .extras { order: 1; }
+  .pub-body > .abstract { order: 2; }
+  .pub-fig { order: 3; display: block; width: 100%; max-width: 360px; margin: 10px 0 4px; }
 }
 /* Larger type and column on wide screens */
 @media (min-width: 1100px) {

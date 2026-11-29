@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Chandni Raja"
+title: ""
 layout: minimal
 redirect_from: 
   - /about/
