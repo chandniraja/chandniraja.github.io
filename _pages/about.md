@@ -22,7 +22,7 @@ redirect_from:
 
 <section class="bio">
   <p>I am an economist with a PhD in Economics from UCLA. I am a Senior Associate in the Antitrust and Competition Economics practice of Charles River Associates, based in San Francisco, and an External Affiliate of the California Center for Population Research at UCLA.</p>
-  <p>My academic research and professional work focus on industrial organization, regulation, and market design. My solo-authored work has been published in the <em>Journal of Health Economics</em> and I have presented my work on invitation in academic and regulatory outlets (U.S. Department of Justice, U.S. Congressional Budget Office, California Department of Health Care Access and Information). I research because I love to learn, create, and inform policy. </p>
+  <p>My academic research and professional work focus on industrial organization, regulation, and market design. My solo-authored work has been published in the <em>Journal of Health Economics</em> and I have presented my work on invitation in academic and regulatory outlets (U.S. Department of Justice, U.S. Congressional Budget Office, California Department of Health Care Access and Information). I do research because I love to learn and to create things. </p>
 </section>
 
 <hr>
