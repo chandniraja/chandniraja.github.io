@@ -45,7 +45,7 @@ redirect_from:
 <hr>
 
 <section>
-  <h3>Publications:</h3>
+  <h3>Peer-Reviewed Publications:</h3>
   <ul class="pubs">
     <li class="with-fig">
       <div class="pub-body">
