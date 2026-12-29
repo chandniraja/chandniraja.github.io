@@ -21,8 +21,8 @@ redirect_from:
 </header>
 
 <section class="bio">
-  <p>I am an economist interested in how markets work and how policy shapes them. I received my PhD in Economics from UCLA in 2025. I'm a Senior Associate in the Antitrust and Competition Economics practice of Charles River Associates and an External Affiliate of the California Center for Population Research at UCLA. Before the PhD, I worked at the World Bank, using large-scale survey data to inform development policy. </p>
-  <p>My research interests lie in industrial organization with a focus on policy-relevant questions. My recent work applies IO tools to healthcare markets, where competition and regulation have large welfare consequences. My solo-authored work is published in the <em>Journal of Health Economics</em> and I have presented my work on invitation in academic and regulatory outlets (U.S. Department of Justice, U.S. Congressional Budget Office, California Department of Health Care Access and Information). </p>
+  <p>I'm an empirical industrial organization economist. I received my PhD in Economics from UCLA in 2025. I'm a Senior Associate in the Antitrust and Competition Economics practice of Charles River Associates and an External Affiliate of the California Center for Population Research at UCLA. Before the PhD, I worked at the World Bank, using large-scale survey data to inform development policy. </p>
+  <p>My research interests lie in applying IO tools to policy-relevant questions. My recent work focuses on healthcare markets, where competition and regulation have large welfare consequences. My solo-authored work is published in the <em>Journal of Health Economics</em> and I have presented my work on invitation in academic and regulatory outlets (U.S. Department of Justice, U.S. Congressional Budget Office, California Department of Health Care Access and Information). </p>
 </section>
 
 <hr>
